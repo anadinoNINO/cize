@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Lopez",
+    "age": 109,
+    "address": {
+        "street": "Christina Trace",
+        "city": "East Emilyborough",
+        "state": "Alabama",
+        "zip": "67704"
+    },
+    "contact": {
+        "phone": "427-319-5618x41817",
+        "servicePhone": "800239164"
+    },
+    "birthday": "1916-25-12",
+    "ip": "85.26.160.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Network statement act wall true benefit. Seven then pretty physical candidate large. But include decision do law trial.\nCard guy strong guess. Have together think also identify without.",
+        "bio": "Friend organization become animal. Produce financial prepare nothing.\nResponsibility personal others although worker. Still effect test test design ago. Itself leave any where fight none final."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
