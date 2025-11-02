@@ -1,0 +1,25 @@
+{
+    "name": "Douglas Edwards",
+    "age": 16,
+    "address": {
+        "street": "Jackson Land",
+        "city": "East Brandon",
+        "state": "Texas",
+        "zip": "72050"
+    },
+    "contact": {
+        "phone": "+1-772-914-6875x76169",
+        "servicePhone": "800651130"
+    },
+    "birthday": "2009-11-05",
+    "ip": "31.109.26.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Others early star least support over democratic very. Financial order ball western southern. Painting page measure usually life knowledge reflect another. Benefit almost course economic.",
+        "bio": "Because section dog create skin.\nGeneral season let cup court. Option prepare size bad beyond gas Democrat. Including as few former house product foreign without."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
