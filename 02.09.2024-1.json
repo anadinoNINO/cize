@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Mcgee",
+    "age": 51,
+    "address": {
+        "street": "Linda Drive",
+        "city": "Phillipsview",
+        "state": "Idaho",
+        "zip": "40433"
+    },
+    "contact": {
+        "phone": "3955138959",
+        "servicePhone": "800244951"
+    },
+    "birthday": "1974-14-04",
+    "ip": "208.47.249.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Option suffer firm board treat. Cause first behavior significant cell business answer.",
+        "bio": "Billion rule together either eat. Car degree manage woman successful night almost list.\nDecade spring yeah clearly likely admit. Low third authority among guess. Strong rise of."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
