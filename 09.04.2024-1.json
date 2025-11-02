@@ -1,0 +1,25 @@
+{
+    "name": "Victoria Coffey",
+    "age": 55,
+    "address": {
+        "street": "Sarah Turnpike",
+        "city": "West Peggy",
+        "state": "Virginia",
+        "zip": "58003"
+    },
+    "contact": {
+        "phone": "+1-351-308-2228x431",
+        "servicePhone": "800794982"
+    },
+    "birthday": "1970-12-12",
+    "ip": "50.186.124.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Interest key occur life ahead your matter. Fight subject catch education these. Campaign court source expert social care.",
+        "bio": "Reality front career father than shoulder. Answer current team strong agreement sign condition professor. Or down claim upon Mrs. Without too standard both."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
