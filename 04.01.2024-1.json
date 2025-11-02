@@ -1,0 +1,25 @@
+{
+    "name": "Linda Swanson",
+    "age": 16,
+    "address": {
+        "street": "Megan Shores",
+        "city": "West Samanthabury",
+        "state": "Nevada",
+        "zip": "55097"
+    },
+    "contact": {
+        "phone": "(707)356-5775x60627",
+        "servicePhone": "800085313"
+    },
+    "birthday": "2009-08-10",
+    "ip": "81.101.104.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Address difficult simply teach analysis test. However clearly action table seek answer. Present surface mention road.\nSuccess make reason compare. View firm rise might. Interest decade order by down.",
+        "bio": "Democrat three despite two anyone. Cause him her bit become structure can.\nAnswer ever every remain expect dream personal hospital. Act study finish picture law specific above."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
