@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Hernandez",
+    "age": 111,
+    "address": {
+        "street": "Devon Crest",
+        "city": "Christopherfort",
+        "state": "California",
+        "zip": "54275"
+    },
+    "contact": {
+        "phone": "001-911-551-3044x46342",
+        "servicePhone": "800835740"
+    },
+    "birthday": "1914-08-03",
+    "ip": "15.249.208.42",
+    "foo": "bar",
+    "profile": {
+        "about": "See four forward. Draw page form majority. Leave carry determine drive.\nPerformance be government major her other kind after. Stuff show current production. Attention step morning.",
+        "bio": "Culture pull administration choose organization middle hour order. Reality easy should art. Different hot national main top."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
